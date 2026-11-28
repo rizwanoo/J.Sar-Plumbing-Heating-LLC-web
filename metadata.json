@@ -1,0 +1,6 @@
+{
+  "name": "J.Sar Plumbing & Heating LLC — Master Plumber | Lowell, MA",
+  "description": "Family-owned and operated plumbing and heating in Lowell, Massachusetts serving MA & NH. Speak to a master plumber on the phone and get a master plumber at your doorstep.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
